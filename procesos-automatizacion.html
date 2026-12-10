@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-  :root { --navy:#28374a; --navy-dk:#1e2c3a; --terra:#754437; --terra-lt:#8f5446; --cream:#e5e2d7; --cream-lt:#f2f0ea; --cream-dk:#cac6b8; --warm-gray:#c8bcac; --white:#ffffff; --text:#3a4a58; --muted:#7a8a96; }
+  :root { --navy:#28374a; --navy-dk:#1e2c3a; --terra:#754437; --terra-lt:#8f5446; --cream:#e5e2d7; --cream-lt:#f2f0ea; --cream-dk:#cac6b8; --warm-gray:#c8bcac; --white:#ffffff; --text:#3a4a58; --muted:#566571; }
   *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
   html { scroll-behavior:smooth; }
   body { font-family:'DM Sans',sans-serif; background:var(--cream-lt); color:var(--text); line-height:1.6; }
@@ -70,7 +70,7 @@
   .hero::before { content:''; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--terra); }
   .hero::after { content:''; position:absolute; right:-100px; top:-100px; width:380px; height:380px; border-radius:50%; background:radial-gradient(circle,rgba(117,68,55,0.1) 0%,transparent 70%); pointer-events:none; }
   .hero-inner { max-width:800px; position:relative; z-index:1; }
-  .hero-label { font-size:10px; color:rgba(229,226,215,0.65); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:20px; }
+  .hero-label { font-size:12px; color:rgba(229,226,215,0.65); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:20px; }
   .hero-title { font-family:'Cormorant Garamond',serif; font-size:clamp(43.7px,6.9vw,71.3px); font-weight:600; color:var(--white); line-height:1.1; margin-bottom:22px; }
   .hero-title em { color:var(--cream); font-style:italic; }
   .hero-body { font-size:17px; color:var(--cream-dk); line-height:1.75; max-width:620px; margin-bottom:36px; font-weight:300; }
@@ -79,13 +79,13 @@
   .stat-item { flex:1; text-align:center; padding:0 20px; border-right:1px solid rgba(255,255,255,0.2); }
   .stat-item:last-child { border-right:none; }
   .stat-num { font-family:'Cormorant Garamond',serif; font-size:34.5px; font-weight:600; color:var(--white); display:block; line-height:1; margin-bottom:4px; }
-  .stat-label { font-size:11px; color:rgba(255,255,255,0.75); text-transform:uppercase; letter-spacing:1px; }
+  .stat-label { font-size:12px; color:rgba(255,255,255,0.75); text-transform:uppercase; letter-spacing:1px; }
   .section { padding:80px 60px; }
   .section.alt { background:var(--cream); }
   .section.dark { background:var(--navy); }
   .section-header { margin-bottom:52px; }
-  .sec-label { font-size:10px; color:var(--terra); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:10px; }
-  .sec-label.light { color:rgba(229,226,215,0.5); }
+  .sec-label { font-size:12px; color:var(--terra); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:10px; }
+  .sec-label.light { color:rgba(229,226,215,0.7); }
   .sec-title { font-family:'Cormorant Garamond',serif; font-size:clamp(29.9px,4.6vw,41.4px); color:var(--navy); font-weight:600; line-height:1.2; }
   .sec-title.light { color:var(--white); }
   .sec-intro { font-size:16px; color:var(--muted); margin-top:12px; max-width:600px; line-height:1.7; }
@@ -93,13 +93,13 @@
   .products-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
   .product-card { background:var(--white); border-top:4px solid var(--terra); padding:40px 36px 44px; transition:transform 0.3s,box-shadow 0.3s; }
   .product-card:hover { transform:translateY(-4px); box-shadow:0 20px 50px rgba(40,55,74,0.12); }
-  .product-num { font-family:'Cormorant Garamond',serif; font-size:57.5px; font-weight:600; color:var(--cream-dk); line-height:1; margin-bottom:14px; }
+  .product-num { font-family:'Cormorant Garamond',serif; font-size:57.5px; font-weight:600; color:#96917d; line-height:1; margin-bottom:14px; }
   .product-title { font-family:'Cormorant Garamond',serif; font-size:25.3px; font-weight:600; color:var(--navy); line-height:1.25; margin-bottom:8px; }
-  .product-subtitle { font-size:13px; color:var(--terra); font-weight:500; font-style:italic; margin-bottom:20px; }
+  .product-subtitle { font-size:14px; color:var(--terra); font-weight:500; font-style:italic; margin-bottom:20px; }
   .product-divider { width:40px; height:2px; background:var(--terra); margin-bottom:20px; opacity:0.4; }
   .product-body { font-size:14.5px; color:var(--text); line-height:1.75; margin-bottom:28px; }
   .feature-list { list-style:none; display:flex; flex-direction:column; gap:10px; margin-bottom:28px; }
-  .feature-list li { font-size:13.5px; color:var(--text); line-height:1.55; padding-left:18px; position:relative; }
+  .feature-list li { font-size:14px; color:var(--text); line-height:1.55; padding-left:18px; position:relative; }
   .feature-list li::before { content:'—'; position:absolute; left:0; color:var(--terra); font-size:11px; top:2px; }
   .product-badge { display:flex; align-items:center; gap:10px; font-size:12px; color:var(--terra); font-weight:500; padding-top:20px; border-top:1px solid rgba(117,68,55,0.15); }
   .badge-dot { width:7px; height:7px; border-radius:50%; background:var(--terra); flex-shrink:0; }
@@ -107,25 +107,25 @@
   .step { background:rgba(255,255,255,0.05); border:1px solid rgba(229,226,215,0.1); padding:32px 24px; border-radius:2px; }
   .step-num { font-family:'Cormorant Garamond',serif; font-size:41.4px; font-weight:600; color:var(--cream-dk); line-height:1; margin-bottom:14px; }
   .step-title { font-family:'Cormorant Garamond',serif; font-size:18.4px; font-weight:600; color:var(--white); margin-bottom:10px; }
-  .step-body { font-size:13.5px; color:var(--cream-dk); line-height:1.65; }
+  .step-body { font-size:14px; color:var(--cream-dk); line-height:1.65; }
   .diff-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
   .diff-item { padding:28px 24px; border:1px solid rgba(40,55,74,0.1); border-top:3px solid var(--terra); transition:transform 0.25s,box-shadow 0.25s; }
   .diff-item:hover { transform:translateY(-3px); box-shadow:0 12px 30px rgba(40,55,74,0.08); }
   .diff-icon { font-size:22px; color:var(--terra); margin-bottom:12px; }
   .diff-title { font-family:'Cormorant Garamond',serif; font-size:18.4px; font-weight:600; color:var(--navy); margin-bottom:10px; }
-  .diff-body { font-size:13.5px; color:var(--muted); line-height:1.65; }
+  .diff-body { font-size:14px; color:var(--muted); line-height:1.65; }
   .cta-section { background:var(--navy-dk); padding:80px 60px; text-align:center; }
-  .cta-label { font-size:10px; color:rgba(229,226,215,0.65); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:16px; }
+  .cta-label { font-size:12px; color:rgba(229,226,215,0.65); letter-spacing:4px; text-transform:uppercase; font-weight:500; margin-bottom:16px; }
   .cta-title { font-family:'Cormorant Garamond',serif; font-size:clamp(29.9px,4.6vw,43.7px); font-weight:600; color:var(--white); line-height:1.2; margin-bottom:14px; }
   .cta-sub { font-size:15px; color:var(--cream-dk); margin-bottom:40px; }
   .contacts-row { display:flex; justify-content:center; gap:48px; flex-wrap:wrap; }
   .contact-block { text-align:center; }
-  .contact-name { font-size:11px; color:var(--muted); letter-spacing:2px; text-transform:uppercase; margin-bottom:6px; }
+  .contact-name { font-size:12px; color:var(--muted); letter-spacing:2px; text-transform:uppercase; margin-bottom:6px; }
   .contact-detail { font-size:15px; color:var(--cream); text-decoration:none; transition:color 0.2s; }
   .contact-detail:hover { color:var(--terra); }
   footer { background:#111b28; padding:1.8rem 60px; display:flex; align-items:center; justify-content:space-between; }
   .footer-logo img { height:1.5rem; width:auto; opacity:0.7; }
-  .footer-copy { font-size:0.75rem; color:rgba(200,188,172,0.4); letter-spacing:0.05em; }
+  .footer-copy { font-size:0.75rem; color:rgba(200,188,172,0.65); letter-spacing:0.05em; }
   @media (max-width:900px) {
     nav { padding:0 28px; } .nav-links { display:none; } .nav-hamburger { display:flex; }
     .hero,.section,.cta-section { padding-left:28px; padding-right:28px; }
@@ -140,17 +140,53 @@
   .cta-btn { display:inline-block; background:var(--terra); color:var(--white); padding:0.9rem 2.5rem; font-family:'DM Sans',sans-serif; font-size:0.82rem; letter-spacing:0.12em; text-transform:uppercase; text-decoration:none; border-radius:2px; transition:background 0.2s; margin-top:0.5rem; }
   .cta-btn:hover { background:var(--terra-lt); }
   @media (max-width: 520px) { .steps-grid { grid-template-columns: 1fr; } }
+
+  .stat-strip { align-items:flex-start; }
+  @media (max-width: 900px) { .stat-item { flex:1 1 100%; } }
+  /* ── ACCESIBILIDAD (BAS-267) ── */
+  .skip-link { position:absolute; left:1rem; top:-200px; z-index:1000; background:#ffffff; color:var(--navy); padding:0.75rem 1.25rem; font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border-radius:2px; box-shadow:0 4px 16px rgba(0,0,0,0.25); }
+  .skip-link:focus { top:1rem; }
+  main:focus { outline:none; }
+  .nav-hamburger { width:44px; height:44px; padding:0; align-items:center; justify-content:center; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior:auto; }
+    *, *::before, *::after { animation-duration:0.01ms !important; animation-delay:0s !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; transition-delay:0s !important; }
+    .reveal { opacity:1 !important; transform:none !important; }
+  }
+  .site-header { position:sticky; top:0; z-index:100; }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Procesos y automatización",
+  "serviceType": "Procesos y automatización",
+  "description": "Procesos y automatización de RRHH: mapeo de procesos, tablero de indicadores e implementación de ATS para áreas de personas que quieren decidir con datos.",
+  "url": "https://equise.com.ar/procesos-automatizacion.html",
+  "provider": {
+    "@type": "ProfessionalService",
+    "@id": "https://equise.com.ar/#organizacion",
+    "name": "Equisé",
+    "url": "https://equise.com.ar/"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Argentina"
+  },
+  "inLanguage": "es"
+}
+</script>
 </head>
 <body>
-
-<nav id="nav">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+<nav id="nav" aria-label="Principal">
   <a class="nav-logo" href="index.html"><img src="images/logo_horizontal.png" alt="Equisé" /></a>
   <ul class="nav-links">
     <li><a href="index.html#propuesta">Propuesta</a></li>
     <li class="nav-dropdown" id="nav-dropdown">
-      <button class="nav-dropdown-toggle" id="services-toggle">Servicios <span class="dropdown-arrow">▾</span></button>
-      <ul class="dropdown-menu">
+      <button class="nav-dropdown-toggle" id="services-toggle" aria-expanded="false" aria-controls="services-menu">Servicios <span class="dropdown-arrow" aria-hidden="true">▾</span></button>
+      <ul class="dropdown-menu" id="services-menu">
         <li><a href="diagnostico-organizacional.html">Diagnóstico Organizacional</a></li>
         <li><a href="reclutamiento.html">Reclutamiento y Selección</a></li>
         <li><a href="gestion-personas.html">Gestión de Personas</a></li>
@@ -163,14 +199,15 @@
     <li><a href="index.html#nosotros">Nosotros</a></li>
     <li><a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="nav-cta" target="_blank" rel="noopener">Conversemos</a></li>
   </ul>
-  <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
 </nav>
+</header>
 <div class="mobile-menu" id="mobile-menu">
   <ul class="mobile-links">
     <li><a href="index.html#propuesta" class="mobile-link">Propuesta</a></li>
     <li class="mobile-accordion-item" id="mobile-accordion">
-      <button class="mobile-accordion-toggle">Servicios <span class="mobile-arrow">▾</span></button>
-      <ul class="mobile-accordion-body">
+      <button class="mobile-accordion-toggle" aria-expanded="false" aria-controls="mobile-services">Servicios <span class="mobile-arrow" aria-hidden="true">▾</span></button>
+      <ul class="mobile-accordion-body" id="mobile-services">
         <li><a href="diagnostico-organizacional.html">Diagnóstico Organizacional</a></li>
         <li><a href="reclutamiento.html">Reclutamiento y Selección</a></li>
         <li><a href="gestion-personas.html">Gestión de Personas</a></li>
@@ -184,27 +221,28 @@
     <li class="mobile-cta-wrap"><a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="mobile-link mobile-cta" target="_blank" rel="noopener">Conversemos</a></li>
   </ul>
 </div>
+<main id="contenido" tabindex="-1">
 
 
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-label">Servicio · Procesos y automatización</div>
-    <h1 class="hero-title">Decidir bien requiere datos.<br>Tenerlos requiere<br><em>proceso.</em></h1>
-    <p class="hero-body">La mayoría de las áreas de RRHH trabajan con intuición y planillas. Ayudamos a instalar procesos claros, indicadores útiles y herramientas que <strong>realmente se usan.</strong></p>
+    <h1 class="hero-title">Procesos y automatización:<br>decidir bien requiere datos,<br>y tenerlos requiere <em>proceso.</em></h1>
+    <p class="hero-body">La mayoría de las áreas de RRHH trabajan con intuición y planillas. Ayudamos a instalar procesos claros, indicadores útiles y herramientas que <strong>el equipo usa.</strong></p>
   </div>
 </section>
 
 <div class="stat-strip">
-  <div class="stat-item"><span class="stat-num">40%</span><span class="stat-label">del tiempo del área se pierde en tareas manuales o sin proceso definido</span></div>
-  <div class="stat-item"><span class="stat-num">3×</span><span class="stat-label">más rápido el time-to-hire con un ATS bien configurado y adoptado</span></div>
-  <div class="stat-item"><span class="stat-num">+15 KPIs</span><span class="stat-label">clave para medir lo que realmente importa en el área de personas</span></div>
+  <div class="stat-item"><span class="stat-num">2 frentes</span><span class="stat-label">procesos e indicadores, e implementación de ATS</span></div>
+  <div class="stat-item"><span class="stat-num">1 tablero</span><span class="stat-label">de indicadores, con el mapa de procesos</span></div>
+  <div class="stat-item"><span class="stat-num">4 etapas</span><span class="stat-label">relevamiento, diseño, implementación y adopción</span></div>
 </div>
 
 <section class="section alt">
   <div class="section-header">
     <div class="sec-label">Lo que ofrecemos</div>
     <h2 class="sec-title">Datos que informan.<br>Procesos que funcionan.</h2>
-    <p class="sec-intro">Primero ordenamos los procesos — y de ahí elegimos las herramientas que tienen sentido para cada realidad. La tecnología viene después, siempre.</p>
+    <p class="sec-intro">Primero ordenamos los procesos y después elegimos las herramientas que tienen sentido en cada caso. La tecnología viene después, siempre.</p>
   </div>
   <div class="products-grid">
     <div class="product-card">
@@ -228,13 +266,13 @@
       <h3 class="product-title">Implementación de ATS</h3>
       <div class="product-subtitle">El sistema correcto, bien configurado, bien adoptado</div>
       <div class="product-divider"></div>
-      <p class="product-body">Muchos equipos tienen un ATS que nadie usa o que genera más trabajo que el que ahorra. Ayudamos a elegir, configurar e implementar el sistema adecuado para la realidad de cada organización — y acompañamos la adopción real del equipo.</p>
+      <p class="product-body">Muchos equipos tienen un ATS que nadie usa o que genera más trabajo que el que ahorra. Ayudamos a elegir, configurar e implementar el sistema adecuado para cada organización, y acompañamos al equipo hasta que lo adopta.</p>
       <ul class="feature-list">
-        <li>Diagnóstico del proceso de selección actual y sus necesidades reales</li>
+        <li>Diagnóstico del proceso de selección actual y sus necesidades</li>
         <li>Evaluación y selección del ATS adecuado según tamaño, volumen y presupuesto</li>
         <li>Configuración del sistema: flujos, etapas, roles y automatizaciones</li>
         <li>Carga inicial y migración de información existente</li>
-        <li>Capacitación del equipo de selección en el uso real del sistema</li>
+        <li>Capacitación del equipo de selección en el uso cotidiano del sistema</li>
         <li>Acompañamiento durante las primeras búsquedas para asegurar la adopción</li>
         <li>Definición de los indicadores que el ATS debe generar</li>
       </ul>
@@ -247,13 +285,13 @@
   <div class="section-header">
     <div class="sec-label light">Cómo trabajamos</div>
     <h2 class="sec-title light">Proceso antes que herramienta.</h2>
-    <p class="sec-intro light">Arrancamos entendiendo qué necesita realmente el área — qué procesos existen, dónde se pierde tiempo, qué datos faltan. De ahí decidimos qué instalar y cómo.</p>
+    <p class="sec-intro light">Arrancamos entendiendo qué necesita el área: qué procesos existen, dónde se pierde tiempo y qué datos faltan. De ahí decidimos qué instalar y cómo.</p>
   </div>
   <div class="steps-grid">
     <div class="step"><div class="step-num">01</div><div class="step-title">Relevamiento</div><div class="step-body">Mapeamos cómo funciona hoy el área: qué procesos existen, cuáles son manuales, dónde se pierde tiempo y qué datos no se tienen.</div></div>
     <div class="step"><div class="step-num">02</div><div class="step-title">Diseño</div><div class="step-body">Diseñamos los procesos mejorados y el sistema de indicadores. Definimos qué herramientas tienen sentido antes de evaluar proveedores.</div></div>
     <div class="step"><div class="step-num">03</div><div class="step-title">Implementación</div><div class="step-body">Configuramos e implementamos las herramientas seleccionadas. Acompañamos cada paso para que quede bien hecho desde el principio.</div></div>
-    <div class="step"><div class="step-num">04</div><div class="step-title">Adopción</div><div class="step-body">Capacitamos al equipo, acompañamos las primeras semanas de uso real y ajustamos lo que haga falta para que el sistema se use.</div></div>
+    <div class="step"><div class="step-num">04</div><div class="step-title">Adopción</div><div class="step-body">Capacitamos al equipo, acompañamos las primeras semanas de uso y ajustamos lo que haga falta para que el sistema se use.</div></div>
   </div>
 </section>
 
@@ -263,12 +301,12 @@
     <h2 class="sec-title">Lo que nos diferencia.</h2>
   </div>
   <div class="diff-grid">
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Proceso antes que tecnología</div><div class="diff-body">Empezamos por entender el proceso y la realidad del equipo — y de ahí elegimos la herramienta que tiene sentido. El software viene después del diagnóstico.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Foco en la adopción real</div><div class="diff-body">Un sistema que nadie usa es peor que no tener ninguno. Acompañamos la implementación hasta que el equipo lo usa con naturalidad.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Indicadores que se usan</div><div class="diff-body">Diseñamos tableros simples y útiles — no reportes que se generan una vez y se olvidan. Los datos tienen que servir para decidir.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Adaptado a PyMEs</div><div class="diff-body">Pensamos el sistema en función del equipo que lo va a usar: su tamaño, su madurez y sus procesos reales. La escala importa.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Mirada de RRHH, no de IT</div><div class="diff-body">Configuramos los sistemas desde la lógica del proceso de selección y gestión de personas — no desde la perspectiva técnica.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Al día con las plataformas actuales</div><div class="diff-body">Evaluamos y trabajamos con herramientas modernas — desde ATS especializados hasta plataformas integrales. Conocemos sus diferencias y sabemos qué tiene sentido en cada caso.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Proceso antes que tecnología</div><div class="diff-body">Empezamos por entender el proceso y al equipo, y después elegimos la herramienta que tiene sentido. El software viene después del diagnóstico.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Foco en la adopción</div><div class="diff-body">Un sistema que nadie usa es peor que no tener ninguno. Acompañamos la implementación hasta que el equipo lo usa con naturalidad.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Indicadores que se usan</div><div class="diff-body">Diseñamos tableros simples que se consultan, en lugar de reportes que se generan una vez y se olvidan. Los datos tienen que servir para decidir.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Adaptado a PyMEs</div><div class="diff-body">Pensamos el sistema en función del equipo que lo va a usar: su tamaño, su madurez y sus procesos. La escala importa.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Mirada de RRHH, no de IT</div><div class="diff-body">Configuramos los sistemas con la lógica de la selección y la gestión de personas, más que con la perspectiva técnica.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Al día con las plataformas actuales</div><div class="diff-body">Evaluamos y trabajamos con herramientas actuales, desde ATS especializados hasta plataformas que cubren toda la gestión de personas. Conocemos sus diferencias y sabemos qué tiene sentido en cada caso.</div></div>
   </div>
 </section>
 
@@ -281,6 +319,7 @@
 </section>
 
 
+</main>
 <footer>
   <p class="footer-logo"><img src="images/logo_horizontal.png" alt="Equisé" /></p>
   <p class="footer-copy">www.equise.com.ar · Buenos Aires, Argentina · <a href="privacidad.html" style="color:inherit">Política de privacidad</a></p>
@@ -299,6 +338,26 @@
   ac.querySelector('.mobile-accordion-toggle').addEventListener('click',()=>ac.classList.toggle('open'));
 </script>
 
+<script>
+  // Accesibilidad (BAS-267): aria-expanded sincronizado con los menús y Escape para cerrar
+  (function(){
+    function sync(btn, box, labels){
+      if(!btn||!box) return;
+      var upd=function(){ var o=box.classList.contains('open'); btn.setAttribute('aria-expanded', o?'true':'false'); if(labels) btn.setAttribute('aria-label', o?labels[1]:labels[0]); };
+      upd(); new MutationObserver(upd).observe(box,{attributes:true,attributeFilter:['class']});
+    }
+    sync(document.getElementById('services-toggle'), document.getElementById('nav-dropdown'));
+    sync(document.getElementById('nav-hamburger'), document.getElementById('mobile-menu'), ['Abrir menú','Cerrar menú']);
+    var acc=document.getElementById('mobile-accordion'); if(acc) sync(acc.querySelector('.mobile-accordion-toggle'), acc);
+    document.addEventListener('keydown', function(e){
+      if(e.key!=='Escape') return;
+      var dd=document.getElementById('nav-dropdown');
+      if(dd&&dd.classList.contains('open')){ dd.classList.remove('open'); var t=document.getElementById('services-toggle'); if(t) t.focus(); }
+      var mm=document.getElementById('mobile-menu'), hb=document.getElementById('nav-hamburger');
+      if(mm&&mm.classList.contains('open')&&hb){ hb.click(); hb.focus(); }
+    });
+  })();
+</script>
 <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/51373412.js"></script>
 </body>
 </html>

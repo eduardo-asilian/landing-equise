@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-  :root { --navy:#28374a; --navy-dk:#1e2c3a; --terra:#754437; --terra-lt:#8f5446; --cream:#e5e2d7; --cream-lt:#f2f0ea; --cream-dk:#cac6b8; --warm-gray:#c8bcac; --white:#ffffff; --text:#3a4a58; --muted:#7a8a96; }
+  :root { --navy:#28374a; --navy-dk:#1e2c3a; --terra:#754437; --terra-lt:#8f5446; --cream:#e5e2d7; --cream-lt:#f2f0ea; --cream-dk:#cac6b8; --warm-gray:#c8bcac; --white:#ffffff; --text:#3a4a58; --muted:#566571; }
   *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
   html { scroll-behavior: smooth; }
   body { font-family: 'DM Sans', sans-serif; background: var(--cream-lt); color: var(--text); line-height: 1.6; }
@@ -70,7 +70,7 @@
   .hero::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--terra); }
   .hero::after { content: ''; position: absolute; right: -100px; top: -100px; width: 380px; height: 380px; border-radius: 50%; background: radial-gradient(circle, rgba(117,68,55,0.1) 0%, transparent 70%); pointer-events: none; }
   .hero-inner { max-width: 800px; position: relative; z-index: 1; }
-  .hero-label { font-size: 10px; color: rgba(229,226,215,0.65); letter-spacing: 4px; text-transform: uppercase; font-weight: 500; margin-bottom: 20px; }
+  .hero-label { font-size:12px; color: rgba(229,226,215,0.65); letter-spacing: 4px; text-transform: uppercase; font-weight: 500; margin-bottom: 20px; }
   .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(43.7px,6.9vw,71.3px); font-weight: 600; color: var(--white); line-height: 1.1; margin-bottom: 22px; }
   .hero-title em { color: var(--cream); font-style: italic; }
   .hero-body { font-size: 17px; color: var(--cream-dk); line-height: 1.75; max-width: 620px; margin-bottom: 36px; font-weight: 300; }
@@ -79,13 +79,13 @@
   .stat-item { flex: 1; text-align: center; padding: 0 20px; border-right: 1px solid rgba(255,255,255,0.2); }
   .stat-item:last-child { border-right: none; }
   .stat-num { font-family: 'Cormorant Garamond', serif; font-size: 34.5px; font-weight: 600; color: var(--white); display: block; line-height: 1; margin-bottom: 4px; }
-  .stat-label { font-size: 11px; color: rgba(255,255,255,0.75); text-transform: uppercase; letter-spacing: 1px; }
+  .stat-label { font-size:12px; color: rgba(255,255,255,0.75); text-transform: uppercase; letter-spacing: 1px; }
   .section { padding: 80px 60px; }
   .section.alt { background: var(--cream); }
   .section.dark { background: var(--navy); }
   .section-header { margin-bottom: 52px; }
-  .sec-label { font-size: 10px; color: var(--terra); letter-spacing: 4px; text-transform: uppercase; font-weight: 500; margin-bottom: 10px; }
-  .sec-label.light { color: rgba(229,226,215,0.5); }
+  .sec-label { font-size:12px; color: var(--terra); letter-spacing: 4px; text-transform: uppercase; font-weight: 500; margin-bottom: 10px; }
+  .sec-label.light { color: rgba(229,226,215,0.7); }
   .sec-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(29.9px,4.6vw,41.4px); color: var(--navy); font-weight: 600; line-height: 1.2; }
   .sec-title.light { color: var(--white); }
   .sec-intro { font-size: 16px; color: var(--muted); margin-top: 12px; max-width: 600px; line-height: 1.7; }
@@ -93,13 +93,13 @@
   .products-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
   .product-card { background: var(--white); border-top: 4px solid var(--terra); padding: 40px 36px 44px; transition: transform 0.3s, box-shadow 0.3s; }
   .product-card:hover { transform: translateY(-4px); box-shadow: 0 20px 50px rgba(40,55,74,0.12); }
-  .product-num { font-family: 'Cormorant Garamond', serif; font-size: 57.5px; font-weight: 600; color: var(--cream-dk); line-height: 1; margin-bottom: 14px; }
+  .product-num { font-family: 'Cormorant Garamond', serif; font-size: 57.5px; font-weight: 600; color: #96917d; line-height: 1; margin-bottom: 14px; }
   .product-title { font-family: 'Cormorant Garamond', serif; font-size: 25.3px; font-weight: 600; color: var(--navy); line-height: 1.25; margin-bottom: 8px; }
-  .product-subtitle { font-size: 13px; color: var(--terra); font-weight: 500; font-style: italic; margin-bottom: 20px; }
+  .product-subtitle { font-size:14px; color: var(--terra); font-weight: 500; font-style: italic; margin-bottom: 20px; }
   .product-divider { width: 40px; height: 2px; background: var(--terra); margin-bottom: 20px; opacity: 0.4; }
   .product-body { font-size: 14.5px; color: var(--text); line-height: 1.75; margin-bottom: 28px; }
   .feature-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
-  .feature-list li { font-size: 13.5px; color: var(--text); line-height: 1.55; padding-left: 18px; position: relative; }
+  .feature-list li { font-size:14px; color: var(--text); line-height: 1.55; padding-left: 18px; position: relative; }
   .feature-list li::before { content: '—'; position: absolute; left: 0; color: var(--terra); font-size: 11px; top: 2px; }
   .product-badge { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--terra); font-weight: 500; padding-top: 20px; border-top: 1px solid rgba(117,68,55,0.15); }
   .badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--terra); flex-shrink: 0; }
@@ -107,25 +107,25 @@
   .step { background: rgba(255,255,255,0.05); border: 1px solid rgba(229,226,215,0.1); padding: 32px 24px; border-radius: 2px; }
   .step-num { font-family: 'Cormorant Garamond', serif; font-size: 41.4px; font-weight: 600; color: var(--cream-dk); line-height: 1; margin-bottom: 14px; }
   .step-title { font-family: 'Cormorant Garamond', serif; font-size: 18.4px; font-weight: 600; color: var(--white); margin-bottom: 10px; }
-  .step-body { font-size: 13.5px; color: var(--cream-dk); line-height: 1.65; }
+  .step-body { font-size:14px; color: var(--cream-dk); line-height: 1.65; }
   .diff-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
   .diff-item { padding: 28px 24px; border: 1px solid rgba(40,55,74,0.1); border-top: 3px solid var(--terra); transition: transform 0.25s, box-shadow 0.25s; }
   .diff-item:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(40,55,74,0.08); }
   .diff-icon { font-size: 22px; color: var(--terra); margin-bottom: 12px; }
   .diff-title { font-family: 'Cormorant Garamond', serif; font-size: 18.4px; font-weight: 600; color: var(--navy); margin-bottom: 10px; }
-  .diff-body { font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+  .diff-body { font-size:14px; color: var(--muted); line-height: 1.65; }
   .cta-section { background: var(--navy-dk); padding: 80px 60px; text-align: center; }
-  .cta-label { font-size: 10px; color: rgba(229,226,215,0.65); letter-spacing: 4px; text-transform: uppercase; font-weight: 500; margin-bottom: 16px; }
+  .cta-label { font-size:12px; color: rgba(229,226,215,0.65); letter-spacing: 4px; text-transform: uppercase; font-weight: 500; margin-bottom: 16px; }
   .cta-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(29.9px,4.6vw,43.7px); font-weight: 600; color: var(--white); line-height: 1.2; margin-bottom: 14px; }
   .cta-sub { font-size: 15px; color: var(--cream-dk); margin-bottom: 40px; }
   .contacts-row { display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; }
   .contact-block { text-align: center; }
-  .contact-name { font-size: 11px; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px; }
+  .contact-name { font-size:12px; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px; }
   .contact-detail { font-size: 15px; color: var(--cream); text-decoration: none; transition: color 0.2s; }
   .contact-detail:hover { color: var(--terra); }
   footer { background: #111b28; padding: 1.8rem 60px; display: flex; align-items: center; justify-content: space-between; }
   .footer-logo img { height: 1.5rem; width: auto; opacity: 0.7; }
-  .footer-copy { font-size: 0.75rem; color: rgba(200,188,172,0.4); letter-spacing: 0.05em; }
+  .footer-copy { font-size: 0.75rem; color: rgba(200,188,172,0.65); letter-spacing: 0.05em; }
   @media (max-width: 900px) {
     nav { padding: 0 28px; }
     .nav-links { display: none; }
@@ -142,17 +142,53 @@
   .cta-btn { display:inline-block; background:var(--terra); color:var(--white); padding:0.9rem 2.5rem; font-family:'DM Sans',sans-serif; font-size:0.82rem; letter-spacing:0.12em; text-transform:uppercase; text-decoration:none; border-radius:2px; transition:background 0.2s; margin-top:0.5rem; }
   .cta-btn:hover { background:var(--terra-lt); }
   @media (max-width: 520px) { .steps-grid { grid-template-columns: 1fr; } }
+
+  .stat-strip { align-items:flex-start; }
+  @media (max-width: 900px) { .stat-item { flex:1 1 100%; } }
+  /* ── ACCESIBILIDAD (BAS-267) ── */
+  .skip-link { position:absolute; left:1rem; top:-200px; z-index:1000; background:#ffffff; color:var(--navy); padding:0.75rem 1.25rem; font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border-radius:2px; box-shadow:0 4px 16px rgba(0,0,0,0.25); }
+  .skip-link:focus { top:1rem; }
+  main:focus { outline:none; }
+  .nav-hamburger { width:44px; height:44px; padding:0; align-items:center; justify-content:center; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior:auto; }
+    *, *::before, *::after { animation-duration:0.01ms !important; animation-delay:0s !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; transition-delay:0s !important; }
+    .reveal { opacity:1 !important; transform:none !important; }
+  }
+  .site-header { position:sticky; top:0; z-index:100; }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Gestión de personas",
+  "serviceType": "Gestión de personas",
+  "description": "Gestión de personas para empresas en crecimiento: estructuración del área de RRHH desde cero o una mirada externa para equipos que ya la tienen en marcha.",
+  "url": "https://equise.com.ar/gestion-personas.html",
+  "provider": {
+    "@type": "ProfessionalService",
+    "@id": "https://equise.com.ar/#organizacion",
+    "name": "Equisé",
+    "url": "https://equise.com.ar/"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Argentina"
+  },
+  "inLanguage": "es"
+}
+</script>
 </head>
 <body>
-
-<nav id="nav">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+<nav id="nav" aria-label="Principal">
   <a class="nav-logo" href="index.html"><img src="images/logo_horizontal.png" alt="Equisé" /></a>
   <ul class="nav-links">
     <li><a href="index.html#propuesta">Propuesta</a></li>
     <li class="nav-dropdown" id="nav-dropdown">
-      <button class="nav-dropdown-toggle" id="services-toggle">Servicios <span class="dropdown-arrow">▾</span></button>
-      <ul class="dropdown-menu">
+      <button class="nav-dropdown-toggle" id="services-toggle" aria-expanded="false" aria-controls="services-menu">Servicios <span class="dropdown-arrow" aria-hidden="true">▾</span></button>
+      <ul class="dropdown-menu" id="services-menu">
         <li><a href="diagnostico-organizacional.html">Diagnóstico Organizacional</a></li>
         <li><a href="reclutamiento.html">Reclutamiento y Selección</a></li>
         <li><a href="gestion-personas.html" class="active">Gestión de Personas</a></li>
@@ -165,14 +201,15 @@
     <li><a href="index.html#nosotros">Nosotros</a></li>
     <li><a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="nav-cta" target="_blank" rel="noopener">Conversemos</a></li>
   </ul>
-  <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
 </nav>
+</header>
 <div class="mobile-menu" id="mobile-menu">
   <ul class="mobile-links">
     <li><a href="index.html#propuesta" class="mobile-link">Propuesta</a></li>
     <li class="mobile-accordion-item" id="mobile-accordion">
-      <button class="mobile-accordion-toggle">Servicios <span class="mobile-arrow">▾</span></button>
-      <ul class="mobile-accordion-body">
+      <button class="mobile-accordion-toggle" aria-expanded="false" aria-controls="mobile-services">Servicios <span class="mobile-arrow" aria-hidden="true">▾</span></button>
+      <ul class="mobile-accordion-body" id="mobile-services">
         <li><a href="diagnostico-organizacional.html">Diagnóstico Organizacional</a></li>
         <li><a href="reclutamiento.html">Reclutamiento y Selección</a></li>
         <li><a href="gestion-personas.html">Gestión de Personas</a></li>
@@ -186,18 +223,19 @@
     <li class="mobile-cta-wrap"><a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="mobile-link mobile-cta" target="_blank" rel="noopener">Conversemos</a></li>
   </ul>
 </div>
+<main id="contenido" tabindex="-1">
 
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-label">Servicio · Gestión de personas</div>
-    <h1 class="hero-title">Tu área de personas,<br>a la altura de tu<br><em>crecimiento.</em></h1>
+    <h1 class="hero-title">Gestión de personas:<br>tu área, a la altura<br>de tu <em>crecimiento.</em></h1>
     <p class="hero-body">Crecer sin estructura de RRHH genera fricción, rotación y decisiones caras. Acompañamos a organizaciones en expansión a <strong>ordenar, profesionalizar y potenciar</strong> su gestión de personas.</p>
   </div>
 </section>
 
 <div class="stat-strip">
-  <div class="stat-item"><span class="stat-num">7 de 10</span><span class="stat-label">PyMEs en expansión no tienen procesos de RRHH formalizados</span></div>
-  <div class="stat-item"><span class="stat-num">40%</span><span class="stat-label">de la rotación es evitable con procesos de personas bien diseñados</span></div>
+  <div class="stat-item"><span class="stat-num">2 modalidades</span><span class="stat-label">proyecto de estructuración o acompañamiento mensual</span></div>
+  <div class="stat-item"><span class="stat-num">4 etapas</span><span class="stat-label">del diagnóstico a un área que opera con sus propios recursos</span></div>
   <div class="stat-item"><span class="stat-num">+20 años</span><span class="stat-label">estructurando áreas de RRHH en organizaciones de todo tamaño</span></div>
 </div>
 
@@ -213,7 +251,7 @@
       <h3 class="product-title">Diagnóstico y Estructuración del Área de Personas</h3>
       <div class="product-subtitle">Para organizaciones que necesitan ordenar desde cero o desde lo que tienen</div>
       <div class="product-divider"></div>
-      <p class="product-body">Cuando el negocio crece, lo que antes funcionaba deja de alcanzar. Hacemos un diagnóstico real del estado actual del área y diseñamos la estructura de RRHH que la organización necesita para su próximo tramo de crecimiento.</p>
+      <p class="product-body">Cuando el negocio crece, lo que antes funcionaba deja de alcanzar. Hacemos un diagnóstico del estado actual del área y diseñamos la estructura de RRHH que la organización necesita para su próximo tramo de crecimiento.</p>
       <ul class="feature-list">
         <li>Diagnóstico del estado actual: procesos, políticas, cultura y estructura del área</li>
         <li>Mapeo de roles, responsabilidades y brechas en la gestión de personas</li>
@@ -248,11 +286,11 @@
   <div class="section-header">
     <div class="sec-label light">Cómo trabajamos</div>
     <h2 class="sec-title light">Un proceso claro para ordenar lo que creció.</h2>
-    <p class="sec-intro light">Cada solución parte del diagnóstico real de la organización — de lo que efectivamente puede funcionar en ese contexto y momento específico.</p>
+    <p class="sec-intro light">Cada solución parte del diagnóstico de la organización: de lo que puede funcionar en ese contexto y en ese momento.</p>
   </div>
   <div class="steps-grid">
-    <div class="step"><div class="step-num">01</div><div class="step-title">Diagnóstico Real</div><div class="step-body">Entendemos cómo funciona hoy el área de personas: qué existe, qué falta, qué genera fricción y qué momento atraviesa el negocio.</div></div>
-    <div class="step"><div class="step-num">02</div><div class="step-title">Prioridades y Diseño</div><div class="step-body">Definimos qué ordenar primero y diseñamos la estructura, los procesos y las herramientas adaptadas al tamaño y la cultura de la organización.</div></div>
+    <div class="step"><div class="step-num">01</div><div class="step-title">Diagnóstico</div><div class="step-body">Entendemos cómo funciona hoy el área de personas: qué existe, qué falta, qué genera fricción y qué momento atraviesa el negocio.</div></div>
+    <div class="step"><div class="step-num">02</div><div class="step-title">Prioridades y diseño</div><div class="step-body">Definimos qué ordenar primero y diseñamos la estructura, los procesos y las herramientas adaptadas al tamaño y la cultura de la organización.</div></div>
     <div class="step"><div class="step-num">03</div><div class="step-title">Implementación</div><div class="step-body">Acompañamos la puesta en marcha: presentación al equipo, ajustes sobre la práctica y resolución de lo que aparece al implementar.</div></div>
     <div class="step"><div class="step-num">04</div><div class="step-title">Consolidación</div><div class="step-body">Nos aseguramos de que lo diseñado se sostenga en el tiempo. El área tiene que poder operar con sus propios recursos.</div></div>
   </div>
@@ -265,10 +303,10 @@
   </div>
   <div class="diff-grid">
     <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Experiencia directa en RRHH</div><div class="diff-body">Lideramos áreas de personas durante más de 20 años antes de hacer consultoría. Diseñamos desde la experiencia directa, no desde modelos académicos.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Lectura de cultura y contexto</div><div class="diff-body">Cada organización tiene su historia y su momento. No aplicamos plantillas — construimos soluciones que encajan con la realidad concreta de cada cliente.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Lectura de cultura y contexto</div><div class="diff-body">Cada organización tiene su historia y su momento. Construimos soluciones que encajan con la situación de cada cliente, sin plantillas.</div></div>
     <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Foco en la implementación</div><div class="diff-body">Acompañamos hasta que los procesos funcionan, el equipo los adoptó y la organización puede sostenerlos sola. Eso no termina con la entrega de un documento.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Adaptado al tamaño real</div><div class="diff-body">Diseñamos estructuras para PyMEs y organizaciones en crecimiento, no para grandes corporaciones. La escala importa.</div></div>
-    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Mirada integral de personas</div><div class="diff-body">Integramos selección, cultura, desempeño y desarrollo. La gestión de personas es un sistema — lo tratamos como tal.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Adaptado a tu tamaño</div><div class="diff-body">Diseñamos estructuras para PyMEs y organizaciones en crecimiento, no para grandes corporaciones. La escala importa.</div></div>
+    <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Mirada integral de personas</div><div class="diff-body">Integramos selección, cultura, desempeño y desarrollo. La gestión de personas es un sistema y la tratamos como tal.</div></div>
     <div class="diff-item"><div class="diff-icon">◎</div><div class="diff-title">Trabajo directo con los fundadores</div><div class="diff-body">Desde la primera reunión hasta la última, trabajas con Eduardo y Ximena. La experiencia y el criterio están presentes en cada paso.</div></div>
   </div>
 </section>
@@ -281,6 +319,7 @@
   <a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="cta-btn" target="_blank" rel="noopener">Conversemos →</a>
 </section>
 
+</main>
 <footer>
   <p class="footer-logo"><img src="images/logo_horizontal.png" alt="Equisé" /></p>
   <p class="footer-copy">www.equise.com.ar · Buenos Aires, Argentina · <a href="privacidad.html" style="color:inherit">Política de privacidad</a></p>
@@ -296,6 +335,26 @@
   mm.querySelectorAll('a').forEach(l => l.addEventListener('click', () => { mm.classList.remove('open'); hb.classList.remove('open'); document.body.style.overflow = ''; }));
   const ac = document.getElementById('mobile-accordion');
   ac.querySelector('.mobile-accordion-toggle').addEventListener('click', () => ac.classList.toggle('open'));
+</script>
+<script>
+  // Accesibilidad (BAS-267): aria-expanded sincronizado con los menús y Escape para cerrar
+  (function(){
+    function sync(btn, box, labels){
+      if(!btn||!box) return;
+      var upd=function(){ var o=box.classList.contains('open'); btn.setAttribute('aria-expanded', o?'true':'false'); if(labels) btn.setAttribute('aria-label', o?labels[1]:labels[0]); };
+      upd(); new MutationObserver(upd).observe(box,{attributes:true,attributeFilter:['class']});
+    }
+    sync(document.getElementById('services-toggle'), document.getElementById('nav-dropdown'));
+    sync(document.getElementById('nav-hamburger'), document.getElementById('mobile-menu'), ['Abrir menú','Cerrar menú']);
+    var acc=document.getElementById('mobile-accordion'); if(acc) sync(acc.querySelector('.mobile-accordion-toggle'), acc);
+    document.addEventListener('keydown', function(e){
+      if(e.key!=='Escape') return;
+      var dd=document.getElementById('nav-dropdown');
+      if(dd&&dd.classList.contains('open')){ dd.classList.remove('open'); var t=document.getElementById('services-toggle'); if(t) t.focus(); }
+      var mm=document.getElementById('mobile-menu'), hb=document.getElementById('nav-hamburger');
+      if(mm&&mm.classList.contains('open')&&hb){ hb.click(); hb.focus(); }
+    });
+  })();
 </script>
 <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/51373412.js"></script>
 </body>

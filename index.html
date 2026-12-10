@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
-  <script src="https://js.hsforms.net/forms/embed/51373412.js" defer></script>
+  <script>document.documentElement.classList.add('js');</script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -138,7 +138,7 @@
     /* ── HERO ── */
     .hero { min-height: 100vh; background: var(--navy); display: grid; grid-template-columns: 1fr 1fr; position: relative; overflow: hidden; }
     .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 10rem 5rem 6rem 4rem; position: relative; z-index: 2; }
-    .hero-eyebrow { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--warm-gray); margin-bottom: 2rem; opacity: 0; animation: fadeUp 0.8s 0.2s forwards; }
+    .hero-eyebrow { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--warm-gray); margin-bottom: 2rem; opacity: 0; animation: fadeUp 0.8s 0.2s forwards; }
     .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem,5vw,5rem); font-weight: 300; line-height: 1.1; color: var(--cream); margin-bottom: 2rem; opacity: 0; animation: fadeUp 0.8s 0.4s forwards; }
     .hero-title em { font-style: italic; color: var(--warm-gray); }
     .hero-sub { font-size: 1rem; line-height: 1.7; color: var(--warm-gray); max-width: 38ch; margin-bottom: 3rem; font-weight: 300; opacity: 0; animation: fadeUp 0.8s 0.6s forwards; }
@@ -156,7 +156,7 @@
     /* ── SHARED ── */
     .rule { width: 2.5rem; height: 2px; background: var(--terra); margin-bottom: 1.5rem; }
     section { padding: 7rem 4rem; }
-    .section-label { font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--terra); margin-bottom: 1rem; display: block; }
+    .section-label { font-size: 0.75rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--terra); margin-bottom: 1rem; display: block; }
     .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.2rem,3.5vw,3.4rem); font-weight: 400; line-height: 1.2; color: var(--navy); margin-bottom: 1.5rem; }
     .section-title em { font-style: italic; color: var(--terra); }
     .section-lead { font-size: 1.05rem; line-height: 1.75; color: var(--text-mid); max-width: 55ch; font-weight: 300; }
@@ -179,7 +179,7 @@
     .step { padding: 0 1.5rem; }
     .step-num { width: 4rem; height: 4rem; border-radius: 50%; background: var(--terra); color: var(--cream); font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; position: relative; z-index: 1; }
     .step-title { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; font-weight: 600; color: var(--cream); margin-bottom: 0.7rem; }
-    .step-desc { font-size: 0.82rem; line-height: 1.6; color: var(--warm-gray); font-weight: 300; }
+    .step-desc { font-size: 0.875rem; line-height: 1.6; color: var(--warm-gray); font-weight: 300; }
 
     /* ── SERVICIOS ── */
     .servicios { background: var(--white); }
@@ -192,7 +192,7 @@
     .servicio-icon { font-size: 1.8rem; margin-bottom: 1.2rem; display: block; color: var(--terra); }
     .servicio-title { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 600; color: var(--navy); margin-bottom: 1rem; }
     .servicio-desc { font-size: 0.88rem; line-height: 1.7; color: var(--text-mid); font-weight: 300; }
-    .servicio-link { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1.4rem; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--terra); font-weight: 500; transition: gap 0.25s; }
+    .servicio-link { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1.4rem; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--terra); font-weight: 500; transition: gap 0.25s; }
     .servicio-card:hover .servicio-link { gap: 0.85rem; }
 
     /* ── DIAGNÓSTICO (punto de partida) ── */
@@ -206,7 +206,7 @@
 
     /* ── IMPACTO ── */
     .impacto { background: var(--terra); display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
-    .impacto .section-label { color: rgba(244,237,224,0.6); }
+    .impacto .section-label { color: rgba(244,237,224,0.85); }
     .impacto .section-title { color: var(--cream); }
     .impacto .section-title em { color: rgba(244,237,224,0.7); }
     .impacto .section-lead { color: rgba(244,237,224,0.75); }
@@ -227,11 +227,11 @@
 
     /* ── CONTACTO ── */
     .contacto { background: var(--navy); display: grid; grid-template-columns: 1fr 1.1fr; gap: 6rem; align-items: start; }
-    .hs-card { background: var(--cream); border-radius: 12px; padding: 2.5rem; }
+    .contacto-cta { margin-bottom: 2.5rem; }
     .contacto .section-label { color: var(--warm-gray); }
     .contacto .section-title { color: var(--cream); }
     .contacto .section-title em { color: var(--warm-gray); }
-    .contacto .section-lead { color: rgba(244,237,224,0.55); margin-bottom: 2.5rem; }
+    .contacto .section-lead { color: rgba(244,237,224,0.55); margin-bottom: 0; }
     .clinks { display: flex; flex-direction: column; gap: 1rem; }
     .clink { display: flex; align-items: center; gap: 1rem; color: var(--warm-gray); text-decoration: none; font-size: 0.9rem; transition: color 0.2s, gap 0.2s; }
     .clink:hover { color: var(--cream); gap: 1.4rem; }
@@ -240,13 +240,13 @@
     /* ── FOOTER ── */
     footer { background: #111b28; padding: 2rem 4rem; display: flex; align-items: center; justify-content: space-between; }
     .footer-logo img { height: 1.6rem; width: auto; display: block; opacity: 0.7; }
-    .footer-copy { font-size: 0.75rem; color: rgba(200,188,172,0.4); letter-spacing: 0.05em; }
+    .footer-copy { font-size: 0.75rem; color: rgba(200,188,172,0.65); letter-spacing: 0.05em; }
 
     /* ── ANIMATIONS ── */
     @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes zoomIn { from { transform: scale(1.06); } to { transform: scale(1); } }
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .reveal.visible { opacity: 1; transform: none; }
+    .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .js .reveal.visible { opacity: 1; transform: none; }
     .reveal-delay-1 { transition-delay: 0.1s; }
     .reveal-delay-2 { transition-delay: 0.2s; }
     .reveal-delay-3 { transition-delay: 0.3s; }
@@ -277,21 +277,72 @@
   .cta-btn:hover { background:var(--terra-lt); }
     @media (max-width: 900px) { .hero { padding-left: 0; padding-right: 0; grid-template-columns: minmax(0,1fr); } .hero-actions { flex-wrap: wrap; } }
     @media (max-width: 360px) { .hero-title { font-size: 2.5rem; } .proceso-steps { grid-template-columns: 1fr; } }
-  </style>
+  
+  h2.section-label { font-weight:400; }
+  /* ── ACCESIBILIDAD (BAS-267) ── */
+  .skip-link { position:absolute; left:1rem; top:-200px; z-index:1000; background:#ffffff; color:var(--navy); padding:0.75rem 1.25rem; font-family:'DM Sans',sans-serif; font-size:14px; font-weight:500; text-decoration:none; border-radius:2px; box-shadow:0 4px 16px rgba(0,0,0,0.25); }
+  .skip-link:focus { top:1rem; }
+  main:focus { outline:none; }
+  .nav-hamburger { width:44px; height:44px; padding:0; align-items:center; justify-content:center; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior:auto; }
+    *, *::before, *::after { animation-duration:0.01ms !important; animation-delay:0s !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; transition-delay:0s !important; }
+    .reveal { opacity:1 !important; transform:none !important; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://equise.com.ar/#organizacion",
+  "name": "Equisé",
+  "alternateName": "Equisé Consultoría de Recursos Humanos",
+  "url": "https://equise.com.ar/",
+  "logo": "https://equise.com.ar/images/logo_horizontal.png",
+  "image": "https://equise.com.ar/images/og-image.jpg",
+  "description": "Acompañamiento estratégico en gestión de personas. Ayudamos a líderes y organizaciones a ordenar, decidir y delegar con criterio y cuidado.",
+  "email": "info@equise.com.ar",
+  "telephone": "+54 9 11 7357-8219",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Buenos Aires",
+    "addressCountry": "AR"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Argentina"
+  },
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Eduardo Asilian"
+    },
+    {
+      "@type": "Person",
+      "name": "Ximena Pecile"
+    }
+  ],
+  "sameAs": [
+    "https://instagram.com/equise.ok",
+    "https://www.linkedin.com/company/equise-ok"
+  ]
+}
+</script>
 </head>
 <body>
-
-  <nav id="nav">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+  <nav id="nav" aria-label="Principal">
     <a class="nav-logo" href="#">
       <img src="images/logo_horizontal.png" alt="Equisé" />
     </a>
     <ul class="nav-links">
       <li><a href="#propuesta">Propuesta</a></li>
       <li class="nav-dropdown" id="nav-dropdown">
-        <button class="nav-dropdown-toggle" id="services-toggle">
-          Servicios <span class="dropdown-arrow">▾</span>
+        <button class="nav-dropdown-toggle" id="services-toggle" aria-expanded="false" aria-controls="services-menu">
+          Servicios <span class="dropdown-arrow" aria-hidden="true">▾</span>
         </button>
-        <ul class="dropdown-menu">
+        <ul class="dropdown-menu" id="services-menu">
           <li><a href="diagnostico-organizacional.html">Diagnóstico Organizacional</a></li>
           <li><a href="reclutamiento.html">Reclutamiento y Selección</a></li>
           <li><a href="gestion-personas.html">Gestión de Personas</a></li>
@@ -304,17 +355,18 @@
       <li><a href="#nosotros">Nosotros</a></li>
       <li><a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="nav-cta" target="_blank" rel="noopener">Conversemos</a></li>
     </ul>
-    <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú">
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
       <span></span><span></span><span></span>
     </button>
   </nav>
+</header>
 
   <div class="mobile-menu" id="mobile-menu">
     <ul class="mobile-links">
       <li><a href="#propuesta" class="mobile-link">Propuesta</a></li>
       <li class="mobile-accordion-item" id="mobile-accordion">
-        <button class="mobile-accordion-toggle">Servicios <span class="mobile-arrow">▾</span></button>
-        <ul class="mobile-accordion-body">
+        <button class="mobile-accordion-toggle" aria-expanded="false" aria-controls="mobile-services">Servicios <span class="mobile-arrow" aria-hidden="true">▾</span></button>
+        <ul class="mobile-accordion-body" id="mobile-services">
           <li><a href="diagnostico-organizacional.html">Diagnóstico Organizacional</a></li>
           <li><a href="reclutamiento.html">Reclutamiento y Selección</a></li>
           <li><a href="gestion-personas.html">Gestión de Personas</a></li>
@@ -328,6 +380,7 @@
       <li class="mobile-cta-wrap"><a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="mobile-link mobile-cta" target="_blank" rel="noopener">Conversemos</a></li>
     </ul>
   </div>
+<main id="contenido" tabindex="-1">
 
   <!-- HERO -->
   <section class="hero">
@@ -351,8 +404,8 @@
     <div class="reveal">
       <span class="section-label">Nuestro aporte</span>
       <div class="rule"></div>
-      <h2 class="section-title">Transformamos visión<br>en <em>procesos reales</em>.</h2>
-      <p class="section-lead">Acompañamos a organizaciones y líderes a ordenar, decidir y avanzar. Trabajamos sobre los procesos, los vínculos y las personas para que las decisiones se traduzcan en resultados reales y sostenibles.</p>
+      <h2 class="section-title">Transformamos visión<br>en <em>procesos concretos</em>.</h2>
+      <p class="section-lead">Acompañamos a organizaciones y líderes a ordenar, decidir y avanzar. Trabajamos sobre los procesos, los vínculos y las personas para que las decisiones se traduzcan en resultados sostenibles.</p>
     </div>
     <div class="propuesta-pillars">
       <div class="pillar reveal reveal-delay-1">
@@ -382,17 +435,17 @@
     <div class="proceso-steps">
       <div class="step reveal reveal-delay-1">
         <div class="step-num">01</div>
-        <p class="step-title">Lectura de Contexto</p>
-        <p class="step-desc">Personas, cultura, historia y momento real.</p>
+        <p class="step-title">Lectura de contexto</p>
+        <p class="step-desc">Personas, cultura, historia y momento actual.</p>
       </div>
       <div class="step reveal reveal-delay-2">
         <div class="step-num">02</div>
-        <p class="step-title">Priorización y Orden</p>
+        <p class="step-title">Priorización y orden</p>
         <p class="step-desc">Bajamos la visión en procesos concretos.</p>
       </div>
       <div class="step reveal reveal-delay-3">
         <div class="step-num">03</div>
-        <p class="step-title">Definiciones Conjuntas</p>
+        <p class="step-title">Definiciones conjuntas</p>
         <p class="step-desc">Qué se hace, cómo y quién lo sostiene.</p>
       </div>
       <div class="step reveal reveal-delay-4">
@@ -432,7 +485,7 @@
       <a class="servicio-card reveal reveal-delay-1" href="reclutamiento.html">
         <span class="servicio-icon">◈</span>
         <p class="servicio-title">Reclutamiento y Selección</p>
-        <p class="servicio-desc">El inicio real de toda organización. No se trata solo de cubrir posiciones, sino de elegir personas que puedan sostener el crecimiento, la cultura y los resultados del negocio.</p>
+        <p class="servicio-desc">Toda organización empieza por las personas que elige. Buscamos a quienes puedan sostener el crecimiento, la cultura y los resultados del negocio.</p>
         <span class="servicio-link">Ver más →</span>
       </a>
 
@@ -467,7 +520,7 @@
       <a class="servicio-card reveal reveal-delay-3" href="gestion-desempeno.html">
         <span class="servicio-icon">◈</span>
         <p class="servicio-title">Gestión de Desempeño</p>
-        <p class="servicio-desc">Resultados medibles y feedback real. Diseñamos sistemas de evaluación que alinean expectativas y construyen cultura de feedback sostenible.</p>
+        <p class="servicio-desc">Resultados medibles y feedback útil. Diseñamos sistemas de evaluación que alinean expectativas y construyen cultura de feedback sostenible.</p>
         <span class="servicio-link">Ver más →</span>
       </a>
 
@@ -484,7 +537,7 @@
     </div>
     <ul class="impacto-list reveal">
       <li><span class="check">✓</span>Menos fricción en los procesos y en los vínculos.</li>
-      <li><span class="check">✓</span>Más foco en lo que realmente importa.</li>
+      <li><span class="check">✓</span>Más foco en lo que importa.</li>
       <li><span class="check">✓</span>Decisiones más claras y más rápidas.</li>
       <li><span class="check">✓</span>Equipos alineados detrás de un objetivo común.</li>
       <li><span class="check">✓</span>Ritmos de trabajo más sanos y sostenibles.</li>
@@ -498,7 +551,7 @@
         <img class="founders-photo" src="images/founders.webp" alt="Eduardo Asilian y Ximena Pecile, fundadores de Equisé" width="1400" height="1867" loading="lazy" decoding="async" />
       </div>
       <div class="reveal">
-        <span class="section-label">Quiénes somos</span>
+        <h2 class="section-label">Quiénes somos</h2>
         <p class="founders-names">Eduardo Asilian · Ximena Pecile</p>
         <div class="rule"></div>
         <p class="founders-bio">Colegas de trabajo, amigos y socios, con más de 20 años de experiencia liderando equipos y áreas de RRHH en organizaciones de distintos tamaños y sectores.</p>
@@ -515,6 +568,9 @@
       <div class="rule"></div>
       <h2 class="section-title">¿Listo para<br>ordenar, decidir<br><em>y avanzar?</em></h2>
       <p class="section-lead">Si sientes que es momento de trabajar mejor con tu equipo, nos encantaría ser parte de ese proceso.</p>
+    </div>
+    <div class="reveal">
+      <p class="contacto-cta"><a href="https://wa.me/5491173578219?text=Hola%2C%20quiero%20conversar%20con%20Equis%C3%A9." class="btn-primary" target="_blank" rel="noopener">Conversemos</a></p>
       <div class="clinks">
         <a href="mailto:info@equise.com.ar" class="clink"><div class="clink-ico">@</div>info@equise.com.ar</a>
         <a href="https://wa.me/5491173578219" class="clink" target="_blank" rel="noopener"><div class="clink-ico">✆</div>+54 9 11 7357-8219</a>
@@ -522,13 +578,9 @@
         <a href="https://www.linkedin.com/company/equise-ok" class="clink" target="_blank" rel="noopener"><div class="clink-ico">in</div>LinkedIn</a>
       </div>
     </div>
-    <div class="reveal">
-      <div class="hs-card">
-        <div class="hs-form-frame" data-region="na1" data-form-id="c75a0926-65cb-4aa9-84b1-c63ce5d1b205" data-portal-id="51373412"></div>
-      </div>
-    </div>
   </section>
 
+</main>
   <footer>
     <p class="footer-logo"><img src="images/logo_horizontal.png" alt="Equisé" /></p>
     <p class="footer-copy">www.equise.com.ar · Buenos Aires, Argentina · <a href="privacidad.html" style="color:inherit">Política de privacidad</a></p>
@@ -576,13 +628,35 @@
         .addEventListener('click', () => accordionItem.classList.toggle('open'));
     }
 
-    // REVEAL ON SCROLL
+    // REVEAL ON SCROLL (si el navegador no lo soporta, se muestra todo)
+    if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible')); } else {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    }
   </script>
 
+<script>
+  // Accesibilidad (BAS-267): aria-expanded sincronizado con los menús y Escape para cerrar
+  (function(){
+    function sync(btn, box, labels){
+      if(!btn||!box) return;
+      var upd=function(){ var o=box.classList.contains('open'); btn.setAttribute('aria-expanded', o?'true':'false'); if(labels) btn.setAttribute('aria-label', o?labels[1]:labels[0]); };
+      upd(); new MutationObserver(upd).observe(box,{attributes:true,attributeFilter:['class']});
+    }
+    sync(document.getElementById('services-toggle'), document.getElementById('nav-dropdown'));
+    sync(document.getElementById('nav-hamburger'), document.getElementById('mobile-menu'), ['Abrir menú','Cerrar menú']);
+    var acc=document.getElementById('mobile-accordion'); if(acc) sync(acc.querySelector('.mobile-accordion-toggle'), acc);
+    document.addEventListener('keydown', function(e){
+      if(e.key!=='Escape') return;
+      var dd=document.getElementById('nav-dropdown');
+      if(dd&&dd.classList.contains('open')){ dd.classList.remove('open'); var t=document.getElementById('services-toggle'); if(t) t.focus(); }
+      var mm=document.getElementById('mobile-menu'), hb=document.getElementById('nav-hamburger');
+      if(mm&&mm.classList.contains('open')&&hb){ hb.click(); hb.focus(); }
+    });
+  })();
+</script>
   <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/51373412.js"></script>
 </body>
 </html>
